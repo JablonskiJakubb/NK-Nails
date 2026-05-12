@@ -22,3 +22,16 @@ The website should be easy to navigate and provide basic information about the c
 ## Running the Project Locally
 1. **Clone the repository** (or download the `index.html` file)
 2. **Open `index.html` in your web browser**
+
+## Color scheme
+- color-bg: #F0EEE9
+- color-text: #4D5059
+- color-surface: #F5F0EB
+- color-primary: #7B2D3A 
+
+## Fonts
+- Bodoni Moda 400 — headings
+- Libre Baskerville — body
+- DM Sans 300 — labels, CTAs, nav
+
+
